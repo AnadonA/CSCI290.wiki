@@ -1,1 +1,1 @@
-Welcome to the CSCI290 wiki!
+## Business and Training Communications Tool ##
