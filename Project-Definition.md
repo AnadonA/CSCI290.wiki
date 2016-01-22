@@ -4,6 +4,8 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 ### Objectives ###
 1. Develop a communication tool that works on a variety of devices that allows for multiple lanes of discussion.
 2. Develop a method for managing and displaying personnel training progress.
+3. Perform Closed-Alpha and Open Beta testing.
+4. Release the completed project for open use to personnel.
 
 ### Work Breakdown Structure ###
 **1 Develop a communication tool that works on a variety of devices that allows for multiple lanes of discussion**
@@ -40,7 +42,13 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 2.A.3 Develop training manager information view
 
+---
 
+**3- Perform Closed-Alpha and Open Beta testing**
+
+---
+
+**4- Release the completed project for open use to personnel**
 ### Resource Requirements ###
 1)
 
