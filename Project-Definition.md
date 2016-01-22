@@ -44,7 +44,7 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 ---
 
-**3 Perform Closed-Alpha, Open Beta testing and Big-Fixes **
+**3 Perform Closed-Alpha, Open Beta testing and Big-Fixes**
 
 ---
 
