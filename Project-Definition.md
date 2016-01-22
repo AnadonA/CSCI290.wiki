@@ -28,7 +28,7 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 1.C.3 Develop communication information view
 
-
+---
 
 **2- Develop a method for managing and displaying personnel training progress.**
 
