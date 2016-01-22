@@ -32,7 +32,7 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 ---
 
-**2- Develop a method for managing and displaying personnel training progress.**
+**2 Develop a method for managing and displaying personnel training progress.**
 
 **2.A Develop Training Management**
 
@@ -44,11 +44,11 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 ---
 
-**3- Perform Closed-Alpha and Open Beta testing**
+**3 Perform Closed-Alpha and Open Beta testing**
 
 ---
 
-**4- Release the completed project for open use to personnel**
+**4 Release the completed project for open use to personnel**
 ### Resource Requirements ###
 1)
 
