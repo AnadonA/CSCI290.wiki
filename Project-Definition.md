@@ -1,5 +1,5 @@
 ### Project Statement ###
-To develop a full-stack Meteor.JS application/tool that can be used to manage, track and display personnel training progress as well as general communication on a variety of devices on or before April 1st 2016.
+To develop a full-stack Meteor.JS application/tool that can be used to manage, track and display personnel training progress as well as general communication on a variety of devices on or before April 1st, 2016.
 
 ### Objectives ###
 1. Develop a communication tool that works on a variety of devices that allows for multiple lanes of discussion.
