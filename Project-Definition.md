@@ -2,14 +2,14 @@
 To develop a full-stack Meteor.JS application/tool that can be used to manage, track and display personnel training progress as well as general communication on a variety of devices.
 
 ### Objectives ###
-1Develop a communication tool that works on a variety of devices that allows for multiple lanes of discussion.
-2Develop a method for managing and displaying personnel training progress.
+1. Develop a communication tool that works on a variety of devices that allows for multiple lanes of discussion.
+2. Develop a method for managing and displaying personnel training progress.
 
 ### Work Breakdown Structure ###
-1.1a
-1.2b
-2.1c
-2.2d
+1.1. a
+1.2. b
+2.1. c
+2.2. d
 
 ### Resource Requirements ###
 1)
