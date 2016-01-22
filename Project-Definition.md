@@ -8,37 +8,37 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 ### Work Breakdown Structure ###
 **1 Develop a communication tool that works on a variety of devices that allows for multiple lanes of discussion**
 
-**1.a Create Development Server and provide access to the necessary personnel**
+**1.A Create Development Server and provide access to the necessary personnel**
 
-1.a.1 Install SSH and create user groups
+1.A.1 Install SSH and create user groups
 
-1.a.2 Install MongoDB
+1.A.2 Install MongoDB
 
-1.a.3 Install Nodes.JS
+1.A.3 Install Nodes.JS
 
-1.a.4 Install Meteor.JS
+1.A.4 Install Meteor.JS
 
-1.b Develop Application GUI
+1.B Develop Application GUI
 
-**1.c Develop Generic Communication Tool**
+**1.C Develop Generic Communication Tool**
 
-1.c.1 Determine database requirements
+1.C.1 Determine database requirements
 
-1.c.2 Develop input form(s)
+1.C.2 Develop input form(s)
 
-1.c.3 Develop communication information view
+1.C.3 Develop communication information view
 
 
 
 **2- Develop a method for managing and displaying personnel training progress.**
 
-**2-a Develop Training Management**
+**2.A Develop Training Management**
 
-2-a-1 Determine database requirements
+2.A.1 Determine database requirements
 
-2-a-2 Develop input form(s)
+2.A.2 Develop input form(s)
 
-2-a-3 Develop training manager information view
+2.A.3 Develop training manager information view
 
 
 ### Resource Requirements ###
