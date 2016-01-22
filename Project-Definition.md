@@ -12,15 +12,13 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 **1.A Create Development Server and provide access to the necessary personnel**
 
-1.A.1 Install SSH and create user groups
+1.A.1 Create a Development Linux (Ubuntu) Server in the ESXi host
 
-1.A.2 Install MongoDB
+1.A.2 Install SSH, create user groups and secure requisite directory access
 
-1.A.3 Install Nodes.JS
+1.A.3 Install MongoDB, Node.JS and Meteor.JS
 
-1.A.4 Install Meteor.JS
-
-1.B Develop Application GUI
+1.B Develop Application GUI (Look & Feel)
 
 **1.C Develop Generic Communication Tool**
 
