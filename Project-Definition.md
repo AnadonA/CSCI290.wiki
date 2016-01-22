@@ -44,13 +44,22 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 ---
 
-**3 Perform Closed-Alpha and Open Beta testing**
+**3 Perform Closed-Alpha, Open Beta testing and Big-Fixes **
 
 ---
 
 **4 Release the completed project for open use to personnel**
+
+---
+
 ### Resource Requirements ###
-1. Linux (Ubuntu) Server class Development Machine
-2. Programming Workstation(s) for Developer(s)
-3. 
+1.A Linux (Ubuntu) Server class Development Machine
+
+1.B.1 Programming Workstation(s) for Developer(s)
+
+1.B.2 A working knowledge of MongoDB, Meteor.JS, JavaScript, HTML and CSS
+
+
+
+
 
