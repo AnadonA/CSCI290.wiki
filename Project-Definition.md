@@ -6,10 +6,10 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 2. Develop a method for managing and displaying personnel training progress.
 
 ### Work Breakdown Structure ###
-1.1. a
-1.2. b
-2.1. c
-2.2. d
+1. a. Install Server
+1. b. 
+2. a. 
+2. b. 
 
 ### Resource Requirements ###
 1)
