@@ -60,6 +60,7 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 1.B.2 A working knowledge of MongoDB, Meteor.JS, JavaScript, HTML and CSS
 
 4.1 ESXi Virtual Host
+
 4.1.i 4ea. Virtual Linux (Ubuntu) Servers {1ea. Reverse Proxy, 2ea. Application Servers (for load balancing) w/ MongoDB Instances, 1ea. MongoDB Server)
 
 
