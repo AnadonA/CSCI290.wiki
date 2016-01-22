@@ -1,1 +1,5 @@
-... Project Plan goes here ...
+## Responsibility Assignments ##
+
+---
+
+## Deliverables Sequence ##
