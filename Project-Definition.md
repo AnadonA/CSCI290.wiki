@@ -50,7 +50,7 @@ To develop a full-stack Meteor.JS application/tool that can be used to manage, t
 
 **4 Release the completed project for open use to personnel**
 ### Resource Requirements ###
-1 Linux (Ubuntu) Server class Development Machine
-2 Programming Workstation(s) for Developer(s)
-3 
+1. Linux (Ubuntu) Server class Development Machine
+2. Programming Workstation(s) for Developer(s)
+3. 
 
