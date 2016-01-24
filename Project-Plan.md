@@ -3,4 +3,4 @@
 ---
 
 ## Deliverables Sequence ##
-![](csci290.ddns.net/public/_misc/Project WBS Timeline.png)
+![](https://www.dropbox.com/s/iouav2lshm8vmtp/Project%20WBS%20Timeline.png?dl=0)
