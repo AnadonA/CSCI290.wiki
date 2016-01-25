@@ -1,10 +1,10 @@
 ## Responsibility Assignments ##
 
-1.A.1 (AAnadon)
+1.A.1 (AAnadon & DLopez)
 
-1.A.2 (AAnadon)
+1.A.2 (AAnadon & DLopez)
 
-1.A.3 (AAnadon)
+1.A.3 (AAnadon & DLopez)
 
 1.B (DLopez)
 
