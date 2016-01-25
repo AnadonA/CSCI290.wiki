@@ -1,5 +1,7 @@
 ## Responsibility Assignments ##
+1.A.1&nbsp;AAnadon
 
+1.A.2&nbsp;AAnadon
 ---
 
 ## Deliverables Sequence ##
